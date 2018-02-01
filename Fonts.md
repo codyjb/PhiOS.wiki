@@ -25,6 +25,7 @@ OR...
 PhiOS (Source Code Pro from the Font Squirrel website, license is included).
     >   Font Settings: Size 72px, do not include kerning pairs, use TTF outline, hinting, smoothing,
         super sampling level 4
+
     >   Export Options: 0 padding, 5 spacing, equalize cell heights, 2048x2048 texture size, white text
         with alpha, XML file format, .png textures
 - You will require both the .fnt (XML) and .png exported files, drop them both into your Unity project.
