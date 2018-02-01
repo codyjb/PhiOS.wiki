@@ -1,4 +1,3 @@
-# DISPLAY GRID SIZE
 By default, PhiOS uses a fixed display width of 80 characters, and then automatically calculates
 the height based on the font used, the quad height scale and the screen aspect ratio. It will then
 adjust the camera's orthographic size in order to fit the display to the edges of the screen as tightly
