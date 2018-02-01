@@ -1,4 +1,3 @@
-# Fonts 
 PhiOS uses the default REXPaint Codepage 437 font to help you get started quickly.
 You can also use your own fonts in one of two ways :-
 
